@@ -1,0 +1,46 @@
+body{
+    background: rgb(133, 131, 131);
+    border: 2px;
+   
+} 
+#alert{
+    visibility: hidden;      
+    width: fit-content;
+    color: black;
+    border: 5px solid rgba(0, 128, 0, 0.5);
+    background-color:rgba(0, 128, 0, 0.3) ;
+    margin: auto;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    top: 600px;
+    left: 0px;
+    font-size: 180%;
+    font-family: cursive;
+
+}
+
+#quiz-form{
+    width: fit-content;
+    color: black;
+    border: 5px solid rgb(75, 74, 74);
+    margin: auto;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);    
+    border-width: 15px;
+    font-family: cursive;
+}
+
+
+
+
+.question-item-correct{
+    color:green;
+    }
+
+
+.question-item-incorrect{
+    color:red;
+    }
